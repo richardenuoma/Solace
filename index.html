@@ -16,42 +16,8 @@
 </head>
 
 <body>
-    <header>
-        <div class="w bar"><a class="brand" href="index.html"><img src="img/logo-green.png"
-                    alt=""><span>SOLACE<small>MINDCARE &amp; WELLNESS CENTER</small></span></a>
-            <button id="mb" aria-label="Menu"
-                onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
-            <nav>
-                <ul>
-                    <li><a href="index.html" class=on>Home</a></li>
-                    <li class="dd"><a href="#" aria-haspopup="true">About Us</a>
-                        <ul class="sm">
-                            <li><a href="about.html">Our Story</a></li>
-                            <li><a href="providers.html">Our Providers</a></li>
-                            <li><a href="about.html#values">Mission &amp; Values</a></li>
-                        </ul>
-                    </li>
-                    <li class="dd"><a href="#" aria-haspopup="true">Care</a>
-                        <ul class="sm">
-                            <li><a href="services.html">Services</a></li>
-                            <li><a href="conditions.html">Conditions We Treat</a></li>
-                            <li><a href="telepsychiatry.html">Telepsychiatry</a></li>
-                        </ul>
-                    </li>
-                    <li class="dd"><a href="#" aria-haspopup="true">Patients</a>
-                        <ul class="sm">
-                            <li><a href="get-started.html">How to Get Started</a></li>
-                            <li><a href="insurance.html">Insurance &amp; Payment</a></li>
-                            <li><a href="faq.html">FAQ</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="resources.html">Resources</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a class="btn" href="contact.html#book">Book Appointment</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <header id="header"></header>
+
     <div class="hero">
         <div class="w hg">
             <div>
@@ -240,51 +206,10 @@
             <p style="margin-top:20px;opacity:.85"><em>Where healing begins and hope grows.</em></p>
         </div>
     </section>
-    <footer>
-        <div class="w">
-            <div class="grid">
-                <div><img src="img/logo-white.png" alt="" height="54">
-                    <p>Where Healing Begins and Hope Grows.</p>
-                </div>
-                <div>
-                    <h4>Explore</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">Our Story</a></li>
-                        <li><a href="providers.html">Our Providers</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="conditions.html">Conditions</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>More</h4>
-                    <ul>
-                        <li><a href="telepsychiatry.html">Telepsychiatry</a></li>
-                        <li><a href="get-started.html">How to Get Started</a></li>
-                        <li><a href="insurance.html">Insurance</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
-                        <li><a href="resources.html">Resources</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="legal.html">Privacy &amp; Legal</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Contact</h4>
-                    <ul>
-                        <li>Downers Grove, Illinois</li>
-                        <li>Fridays, by appointment</li>
-                        <li>Telehealth: Illinois &amp; Oregon, as authorized</li>
-                        <li>(000) 000-0000</li>
-                        <li><a href="mailto:info@solacemindcarewellness.com">info@solacemindcarewellness.com</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="fb"><b>If you are experiencing a mental health emergency,</b> call or text 988 (Suicide &amp;
-                Crisis Lifeline) or call 911. Solace Mindcare and Wellness Center does not provide emergency services.
-                Information on this site is educational and is not medical advice; it does not create a provider-patient
-                relationship.<br>&copy; 2026 Solace Mindcare and Wellness Center LLC. All rights reserved.</div>
-        </div>
-    </footer>
+    <footer id="footer"></footer>
+
+    <script src="js/fetchHeader.js"></script>
+    <script src="js/fetchFooter.js"></script>
 </body>
 
 </html>
