@@ -1,3 +1,3 @@
-fetch('../partials/footer.html')
+fetch('./footer.html')
 .then(res => res.text())
 .then(data => document.getElementById('footer').innerHTML = data);
