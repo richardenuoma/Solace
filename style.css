@@ -664,3 +664,16 @@ footer li {
     opacity: 0.06;
   }
 }
+
+
+
+/* Cards Hover */
+#cards-container > div {
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+#cards-container > div:hover {
+  transform: scale(1.03) translateY(-4px);
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.4);
+}
