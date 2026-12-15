@@ -183,15 +183,18 @@ nav a.btn {
   background: var(--g);
   color: #fff !important;
 }
+ 
 .btn.o {
-  background: none;
+  background: var(--g);
   border: 2px solid var(--g);
-  color: var(--g) !important;
+  color: var(--w) !important;
   padding: 12px 26px;
 }
+
 .btn.o:hover {
-  background: var(--g);
-  color: #fff !important;
+  background: var(--o) !important;
+  border: 2px solid var(--o);
+  color: #000 !important;
 }
 #mb {
   display: none;
@@ -529,6 +532,12 @@ footer {
   color: #d6e0d3;
   padding: 72px 0 28px;
   font-size: 0.95rem;
+}
+footer img{
+  height: 54px !important;
+  width: auto !important;
+  max-width: none !important;
+  display: block;
 }
 footer a {
   color: #d6e0d3;
